@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabel Kucing</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+
+        .nama-kucing {
+            display: flex;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🐱 Data Kucing Kesayanganku</h1>
+
+    <table border="1" cellpadding="10">
+        <caption>Daftar Kucing Peliharaan</caption>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Foto & Nama</th>
+                <th>Jenis</th>
+                <th>Umur</th>
+                <th>Warna</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td class="nama-kucing">
+                    <img src="leo.jpeg" alt="Leo">
+                    Leo
+                </td>
+                <td>Persia</td>
+                <td>6 Bulan</td>
+                <td>Oranye</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td class="nama-kucing">
+                    <img src="sasa.jpeg" alt="Sasa">
+                    Sasa
+                </td>
+                <td>Scottish Straight</td>
+                <td>1 Tahun</td>
+                <td>Putih</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td class="nama-kucing">
+                    <img src="abu.jpg" alt="Abu">
+                    Abu
+                </td>
+                <td>British Shorthair</td>
+                <td>3 Bulan</td>
+                <td>Abu-abu</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="5">🐾 Total Kucing: 3</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>

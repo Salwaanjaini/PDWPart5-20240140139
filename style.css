@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ffe6f0, #ffd6eb);
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Judul */
+h1 {
+    color: #ff4da6;
+    transition: transform 0.3s ease;
+}
+
+h1:hover {
+    transform: scale(1.05);
+}
+
+/* Tabel */
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+    background-color: #fff0f5;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(255, 77, 166, 0.2);
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Caption */
+caption {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #ff4da6;
+}
+
+/* Header */
+th {
+    background-color: #ff66b2;
+    color: white;
+    padding: 12px;
+    transition: background 0.3s;
+}
+
+th:hover {
+    background-color: #ff3385;
+}
+
+/* Isi tabel */
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ffcce0;
+    transition: background 0.3s ease;
+}
+
+/* Hover baris (tanpa scale biar ga glitch) */
+tr:hover {
+    background-color: #ffd6eb;
+}
+
+/* Hover kolom */
+td:hover {
+    background-color: #ffb3d9;
+    cursor: pointer;
+}
+
+/* Footer */
+tfoot td {
+    font-weight: bold;
+    background-color: #ffb3d9;
+    color: #800040;
+}
+
+/* Foto kucing */
+img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+/* Foto + nama sejajar */
+.nama-kucing {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Animasi muncul */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
